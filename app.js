@@ -37,34 +37,34 @@ const ITINERARIES = {
       ],
     },
     days: [
-      { date: 'Nov 6, Fri', loc: 'Lima', dot: 'blue', transit: [], bullets: ['Work remotely', 'Pack & prepare for travel'], badge: 'Lima' },
-      { date: 'Nov 7, Sat', loc: 'Lima → Cusco', dot: 'blue',
+      { date: 'Mar 6, Fri', loc: 'Lima', dot: 'blue', transit: [], bullets: ['Work remotely', 'Pack & prepare for travel'], badge: 'Lima' },
+      { date: 'Mar 7, Sat', loc: 'Lima → Cusco', dot: 'blue',
         transit: [{ i: 'plane', t: 'Fly to Cusco, arrive midday' }],
         bullets: ['Easy afternoon exploring — light walk, no exertion', 'Visit Cusco Market'], badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 8, Sun', loc: 'Cusco', dot: 'blue',
+      { date: 'Mar 8, Sun', loc: 'Cusco', dot: 'blue',
         transit: [],
         bullets: ['Explore Cusco — easy day', 'Temple of the Sun (Qorikancha)', 'Temple of the Moon'], badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 9, Mon', loc: 'Sacred Valley day trip', dot: 'blue',
+      { date: 'Mar 9, Mon', loc: 'Sacred Valley day trip', dot: 'blue',
         transit: [{ i: 'car', t: '45 min to Urubamba' }],
         bullets: ['2–3 hr horseback ride through Sacred Valley & salt mines (or 5 hr tour incl. Maras + Moray)'],
         transit2: [{ i: 'car', t: '45 min drive back to Cusco' }], badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 10, Tue', loc: 'Cusco → Aguas Calientes', dot: 'blue',
+      { date: 'Mar 10, Tue', loc: 'Cusco → Aguas Calientes', dot: 'blue',
         transit: [{ i: 'bus', t: '2 hr bus to Ollantaytambo' }, { t: 'Explore Ollantaytambo ruins' }, { i: 'train', t: '2 hr train to Aguas Calientes' }],
         bullets: ['Explore Aguas Calientes town', 'Optional hot springs', 'Pack small bag only — main luggage stays at Cusco Airbnb'], badge: 'Aguas Calientes (7,000 ft)' },
-      { date: 'Nov 11, Wed', loc: 'Machu Picchu → Cusco', dot: 'green',
+      { date: 'Mar 11, Wed', loc: 'Machu Picchu → Cusco', dot: 'green',
         transit: [],
         bullets: ['Early entry ticket 7:00 AM (2B) — booked', 'Huayna Picchu hike 10:00 AM (3A) — booked', 'Early checkout'],
         transit2: [{ i: 'train', t: '2 hr train' }, { i: 'bus', t: '+ 2 hr bus back to Cusco (~4 hrs)' }], badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 12, Thu', loc: 'Cusco & Pisac day trip', dot: 'blue',
+      { date: 'Mar 12, Thu', loc: 'Cusco & Pisac day trip', dot: 'blue',
         transit: [{ i: 'car', t: '~1 hr to Pisac' }],
         bullets: ['Visit Pisac archaeological park', 'Pisac market and Tambomachay'],
         transit2: [{ i: 'car', t: '~1 hr drive back to Cusco' }], badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 13, Fri', loc: 'Rainbow Mountain ATV Tour', dot: 'orange', transit: [],
+      { date: 'Mar 13, Fri', loc: 'Rainbow Mountain ATV Tour', dot: 'orange', transit: [],
         bullets: ['Very early pickup, ~3–4 AM', 'Full-day ATV tour + mountain access, 16,000 ft', 'Return to Cusco'], badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 14, Sat', loc: 'Cusco → Lima', dot: 'blue',
+      { date: 'Mar 14, Sat', loc: 'Cusco → Lima', dot: 'blue',
         transit: [{ i: 'plane', t: 'Flight Cusco → Lima' }],
         bullets: ['Enjoy your last day in Lima', 'Depart Lima ~11:00 PM'], badge: 'In flight' },
-      { date: 'Nov 15, Sun', loc: 'Arrive USA', dot: 'blue', transit: [], bullets: ['Arrive ~9:30 AM'], badge: null },
+      { date: 'Mar 15, Sun', loc: 'Arrive USA', dot: 'blue', transit: [], bullets: ['Arrive ~9:30 AM'], badge: null },
     ],
   },
 
@@ -84,37 +84,37 @@ const ITINERARIES = {
       ],
     },
     days: [
-      { date: 'Nov 6, Fri', loc: 'Lima', dot: 'blue', transit: [], bullets: ['Work remotely', 'Pack & prepare for travel'], badge: 'Lima' },
-      { date: 'Nov 7, Sat', loc: 'Lima → Cusco → Ollantaytambo', dot: 'blue',
+      { date: 'Mar 6, Fri', loc: 'Lima', dot: 'blue', transit: [], bullets: ['Work remotely', 'Pack & prepare for travel'], badge: 'Lima' },
+      { date: 'Mar 7, Sat', loc: 'Lima → Cusco → Ollantaytambo', dot: 'blue',
         transit: [{ i: 'plane', t: 'Fly to Cusco, arrive midday' }, { i: 'car', t: 'Travel to Ollantaytambo (~1.5–2 hrs)' }],
         bullets: ['Prepare for elevation on arrival', 'Ollantaytambo Airbnb (9,000 ft) — alt: Lamay Lodge (breakfast included, hot tub, closer to Urubamba)'],
         badge: 'Ollantaytambo (9,000 ft)' },
-      { date: 'Nov 8, Sun', loc: 'Ollantaytambo', dot: 'blue', transit: [],
+      { date: 'Mar 8, Sun', loc: 'Ollantaytambo', dot: 'blue', transit: [],
         bullets: ['Light day — fortress and town exploration'],
         badge: 'Ollantaytambo (9,000 ft)' },
-      { date: 'Nov 9, Mon', loc: 'Moray & Maras → back to Ollantaytambo', dot: 'blue',
+      { date: 'Mar 9, Mon', loc: 'Moray & Maras → back to Ollantaytambo', dot: 'blue',
         transit: [{ i: 'car', t: '20 min drive to Urubamba' }],
         bullets: ['2–3 hr horseback ride through Sacred Valley & salt mines (or 5 hr tour incl. Maras + Moray)'],
         transit2: [{ i: 'car', t: '20 min drive back to Ollantaytambo' }], badge: 'Ollantaytambo (9,000 ft)' },
-      { date: 'Nov 10, Tue', loc: 'Ollantaytambo → Aguas Calientes', dot: 'blue',
+      { date: 'Mar 10, Tue', loc: 'Ollantaytambo → Aguas Calientes', dot: 'blue',
         transit: [{ i: 'train', t: '~2 hr scenic train (Inca Rail / PeruRail)' }],
         bullets: ['Explore Aguas Calientes town', 'Optional hot springs', 'Pack a small bag — main luggage stays at Ollantaytambo Airbnb'],
         badge: 'Aguas Calientes (7,000 ft)' },
-      { date: 'Nov 11, Wed', loc: 'Machu Picchu → Cusco', dot: 'green',
+      { date: 'Mar 11, Wed', loc: 'Machu Picchu → Cusco', dot: 'green',
         transit: [],
         bullets: ['Early entry ticket 7:00 AM (2B) — booked', 'Huayna Picchu hike 10:00 AM (3A) — booked', 'Early checkout', '~2 hr train back to Ollantaytambo', 'Pick up bags from Ollantaytambo Airbnb or luggage locker'],
         transit2: [{ i: 'car', t: '~1.5–2 hr to Cusco (~4 hrs total)' }],
         badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 12, Thu', loc: 'Cusco → Pisac', dot: 'blue',
+      { date: 'Mar 12, Thu', loc: 'Cusco → Pisac', dot: 'blue',
         transit: [{ i: 'car', t: 'Round trip by car' }],
         bullets: ['Pisac archaeological park + market', 'San Pedro Market? (back in Cusco)'],
         badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 13, Fri', loc: 'Rainbow Mountain ATV Tour', dot: 'orange', transit: [],
+      { date: 'Mar 13, Fri', loc: 'Rainbow Mountain ATV Tour', dot: 'orange', transit: [],
         bullets: ['Very early pickup, ~3–4 AM', 'Full-day adventure, 16,000 ft', 'Return to Cusco'], badge: 'Cusco (11,000 ft)' },
-      { date: 'Nov 14, Sat', loc: 'Lima or Cusco → USA', dot: 'blue',
+      { date: 'Mar 14, Sat', loc: 'Lima or Cusco → USA', dot: 'blue',
         transit: [{ i: 'plane', t: 'Flight to USA (via Lima, or direct from Cusco)' }],
         bullets: ['Enjoy your last day — explore, shop, revisit favorites', 'Depart ~11:00 PM (Elle departs 11/14 12 PM)'], badge: 'In flight' },
-      { date: 'Nov 15, Sun', loc: 'Arrive USA', dot: 'blue', transit: [], bullets: ['Arrive ~9:30 AM'], badge: null },
+      { date: 'Mar 15, Sun', loc: 'Arrive USA', dot: 'blue', transit: [], bullets: ['Arrive ~9:30 AM'], badge: null },
     ],
   },
 };
@@ -128,7 +128,7 @@ function renderSummary(el, summary) {
 
 /* ---------------------------------------------------------------
    Day-id helper — shared between the timeline and the map so a click on
-   either side can find its counterpart ("Nov 7, Sat" and "Nov 7" both
+   either side can find its counterpart ("Mar 7, Sat" and "Mar 7" both
    become "nov7").
 --------------------------------------------------------------- */
 function dayIdOf(str) {
@@ -201,7 +201,7 @@ function labelPlacement(key, isEmphasized) {
 
 // Each leg is one day's net travel, drawn as a wide flight-path-style arc
 // from that day's start point to its end point — not a literal traced road.
-// Reversed pairs (e.g. Nov 10 Cusco->Aguas and Nov 11 Aguas->Cusco) bow to
+// Reversed pairs (e.g. Mar 10 Cusco->Aguas and Mar 11 Aguas->Cusco) bow to
 // opposite sides automatically, since the curve always bulges to the left
 // of the direction of travel — flip start/end and the side flips too.
 // Colors are distinct per leg (not reused) so every day reads at a glance;
@@ -209,34 +209,34 @@ function labelPlacement(key, isEmphasized) {
 const MAP_LEGS = {
   cusco: [
     // Sacred Valley day trip via Urubamba (horseback to the salt mines /
-    // Moray/Maras). Nov 8 is now a stay-only day in Cusco (see MAP_STAY_DAYS).
-    { day: 'Nov 9', color: '#7c3aed', from: 'cusco', stops: ['urubamba'], to: 'cusco', modes: ['car'], duration: '~45m/leg', roundTrip: '~1.5h total', bulge: [-0.35, -0.35], place: 'Urubamba' },
+    // Moray/Maras). Mar 8 is now a stay-only day in Cusco (see MAP_STAY_DAYS).
+    { day: 'Mar 9', color: '#7c3aed', from: 'cusco', stops: ['urubamba'], to: 'cusco', modes: ['car'], duration: '~45m/leg', roundTrip: '~1.5h total', bulge: [-0.35, -0.35], place: 'Urubamba' },
     // Relocation to Aguas Calientes via a stop in Ollantaytambo (not a
     // separate round-trip day anymore — Ollantaytambo is just explored
     // during the transfer).
-    { day: 'Nov 10', color: '#0891b2', from: 'cusco', stops: ['ollanta'], to: 'aguas', modes: ['bus', 'train'], duration: '~4h', bulge: [-0.40, 0.16], place: 'Aguas Calientes' },
+    { day: 'Mar 10', color: '#0891b2', from: 'cusco', stops: ['ollanta'], to: 'aguas', modes: ['bus', 'train'], duration: '~4h', bulge: [-0.40, 0.16], place: 'Aguas Calientes' },
     // Large sweeping arc along the bottom instead of cutting through the middle.
-    { day: 'Nov 11', color: '#16a34a', from: 'aguas', stops: ['ollanta'], to: 'cusco', modes: ['train', 'bus'], duration: '~4h', bulge: [-0.9, -0.85], place: 'Cusco' },
+    { day: 'Mar 11', color: '#16a34a', from: 'aguas', stops: ['ollanta'], to: 'cusco', modes: ['train', 'bus'], duration: '~4h', bulge: [-0.9, -0.85], place: 'Cusco' },
     // Cusco -> Pisac day trip (new).
-    { day: 'Nov 12', color: '#be185d', from: 'cusco', stops: ['pisac'], to: 'cusco', modes: ['car'], duration: '~1h', roundTrip: '~2h total', bulge: [0.20, 0.20], place: 'Pisac' },
-    { day: 'Nov 13', color: '#d97706', from: 'cusco', to: 'rainbow', modes: ['car'], duration: '~2.5h', roundTrip: '~5h', bulge: 0.30, place: 'Rainbow Mountain' },
+    { day: 'Mar 12', color: '#be185d', from: 'cusco', stops: ['pisac'], to: 'cusco', modes: ['car'], duration: '~1h', roundTrip: '~2h total', bulge: [0.20, 0.20], place: 'Pisac' },
+    { day: 'Mar 13', color: '#d97706', from: 'cusco', to: 'rainbow', modes: ['car'], duration: '~2.5h', roundTrip: '~5h', bulge: 0.30, place: 'Rainbow Mountain' },
   ],
 
   ollanta: [
-    { day: 'Nov 7', color: '#2563eb', from: 'cusco', to: 'ollanta', modes: ['car'], duration: '~1.5h', bulge: 0.14, place: 'Ollantaytambo' },
-    // Nov 8 (fortress/town, optional horseback add-on) is a stay-only day,
-    // no line. Nov 9 is just Moray/Maras — no Pisac or Chinchero on this day.
+    { day: 'Mar 7', color: '#2563eb', from: 'cusco', to: 'ollanta', modes: ['car'], duration: '~1.5h', bulge: 0.14, place: 'Ollantaytambo' },
+    // Mar 8 (fortress/town, optional horseback add-on) is a stay-only day,
+    // no line. Mar 9 is just Moray/Maras — no Pisac or Chinchero on this day.
     // Pinned by hand just past Urubamba on the return leg (t=0.25 was wrong
     // — for this 2-segment loop that's only halfway to Urubamba, not past
     // it) with its top-left corner on the arc, per the exact spot marked.
-    { day: 'Nov 9', color: '#7c3aed', from: 'ollanta', stops: ['urubamba'], to: 'ollanta', modes: ['car'], duration: '~20m/leg', roundTrip: '~40m total', bulge: [0.30, 0.30], place: 'Moray & Maras', chipT: 0.6, chipAnchor: { ax: 0, ay: 0 } },
-    { day: 'Nov 10', color: '#0891b2', from: 'ollanta', to: 'aguas', modes: ['train'], duration: '~2h', bulge: 0.20, place: 'Aguas Calientes' },
+    { day: 'Mar 9', color: '#7c3aed', from: 'ollanta', stops: ['urubamba'], to: 'ollanta', modes: ['car'], duration: '~20m/leg', roundTrip: '~40m total', bulge: [0.30, 0.30], place: 'Moray & Maras', chipT: 0.6, chipAnchor: { ax: 0, ay: 0 } },
+    { day: 'Mar 10', color: '#0891b2', from: 'ollanta', to: 'aguas', modes: ['train'], duration: '~2h', bulge: 0.20, place: 'Aguas Calientes' },
     // Large sweeping arc along the bottom of the map instead of cutting
     // through the crowded Ollantaytambo/Sacred Valley cluster in the middle.
-    { day: 'Nov 11', color: '#16a34a', from: 'aguas', stops: ['ollanta'], to: 'cusco', modes: ['train', 'car'], duration: '~4h', bulge: [-0.9, -0.85], place: 'Cusco' },
+    { day: 'Mar 11', color: '#16a34a', from: 'aguas', stops: ['ollanta'], to: 'cusco', modes: ['train', 'car'], duration: '~4h', bulge: [-0.9, -0.85], place: 'Cusco' },
     // Cusco -> Pisac only — no Chinchero on this day trip.
-    { day: 'Nov 12', color: '#be185d', from: 'cusco', stops: ['pisac'], to: 'cusco', modes: ['car'], duration: '~1h', roundTrip: '~2h total', bulge: [0.20, 0.20], place: 'Pisac' },
-    { day: 'Nov 13', color: '#d97706', from: 'cusco', to: 'rainbow', modes: ['car'], duration: '~2.5h', roundTrip: '~5h', bulge: 0.30, place: 'Rainbow Mountain' },
+    { day: 'Mar 12', color: '#be185d', from: 'cusco', stops: ['pisac'], to: 'cusco', modes: ['car'], duration: '~1h', roundTrip: '~2h total', bulge: [0.20, 0.20], place: 'Pisac' },
+    { day: 'Mar 13', color: '#d97706', from: 'cusco', to: 'rainbow', modes: ['car'], duration: '~2.5h', roundTrip: '~5h', bulge: 0.30, place: 'Rainbow Mountain' },
   ],
 };
 
@@ -245,8 +245,8 @@ const MAP_LEGS = {
 // and stay visually secondary). Cusco is visited twice non-contiguously in
 // the Original plan, so it lists both stretches.
 const MAP_STAYS = {
-  cusco: { cusco: 'Nov 7–9 & 11–13', aguas: 'Nov 10' },
-  ollanta: { ollanta: 'Nov 7–9', aguas: 'Nov 10', cusco: 'Nov 11–13' },
+  cusco: { cusco: 'Mar 7–9 & 11–13', aguas: 'Mar 10' },
+  ollanta: { ollanta: 'Mar 7–9', aguas: 'Mar 10', cusco: 'Mar 11–13' },
 };
 
 // The single base with the most nights on this itinerary — flagged with a
@@ -254,13 +254,13 @@ const MAP_STAYS = {
 const MAP_HOME = { cusco: 'cusco', ollanta: 'ollanta' };
 
 // Days that involve no travel at all — you're just staying/exploring at a
-// base you're already at (e.g. Nov 8 in Ollantaytambo). These get a plain
+// base you're already at (e.g. Mar 8 in Ollantaytambo). These get a plain
 // day-only chip pinned at that town instead of a travel line, so every day
 // in the itinerary is represented somewhere on the map, not just travel days.
 const MAP_STAY_DAYS = {
-  // Nov 8 is a stay-only day (easy day exploring Cusco archaeological sites).
-  cusco: [{ day: 'Nov 7', at: 'cusco' }, { day: 'Nov 8', at: 'cusco' }],
-  ollanta: [{ day: 'Nov 8', at: 'ollanta' }],
+  // Mar 8 is a stay-only day (easy day exploring Cusco archaeological sites).
+  cusco: [{ day: 'Mar 7', at: 'cusco' }, { day: 'Mar 8', at: 'cusco' }],
+  ollanta: [{ day: 'Mar 8', at: 'ollanta' }],
 };
 
 // Quadratic-bezier interpolation in lat/lng space (fine at this regional
